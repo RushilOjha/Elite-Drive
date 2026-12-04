@@ -1,0 +1,82 @@
+﻿@model IEnumerable<EliteDrive.Models.Car>
+@{
+    ViewData["Title"] = "Elite Drive - Luxury Car Dealership";
+}
+
+<!-- Hero Section -->
+<div class="hero-section">
+    <div class="container">
+        <h1>Welcome to Elite Drive</h1>
+        <p>Experience the pinnacle of automotive excellence</p>
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <a asp-action="MyBookings" asp-controller="Booking" class="btn btn-primary">View Your Bookings</a>
+        }
+        else
+        {
+            <a asp-action="Register" asp-controller="Account" class="btn btn-primary me-2">Register</a>
+            <a asp-action="Login" asp-controller="Account" class="btn btn-outline-light">Login</a>
+        }
+    </div>
+</div>
+
+<!-- Main Content -->
+<div class="container-fluid py-5">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-12">
+                <h2 class="fw-bold mb-2">All Collections</h2>
+                <p class="text-muted">Explore our complete luxury collection</p>
+            </div>
+        </div>
+
+        @if (Model.Any())
+        {
+            <div class="row">
+                @foreach (var car in Model)
+                {
+                    <div class="col-md-4 mb-4">
+                        <div class="card car-card h-100">
+                            <a asp-action="Details" asp-route-id="@car.Id" class="text-decoration-none">
+                                <img src="@car.ImagePath" class="card-img-top car-card-image" alt="@car.Name" />
+                            </a>
+                            <div class="card-body car-card-body">
+                                <a asp-action="Details" asp-route-id="@car.Id" class="text-decoration-none">
+                                    <h5 class="card-title car-card-title">@car.Name</h5>
+                                </a>
+                                <p class="card-text car-card-description">@car.Description</p>
+                                <h4 class="car-card-price">$@car.Price.ToString("N0")</h4>
+                                <div class="car-card-specs">
+                                    <span class="car-card-spec">Luxury</span>
+                                    <span class="car-card-spec">Premium</span>
+                                </div>
+                                <div class="btn-group w-100" role="group">
+                                    <a asp-action="Details" asp-route-id="@car.Id" class="btn btn-outline-primary">View Details</a>
+                                    @if (User.Identity?.IsAuthenticated == true)
+                                    {
+                                        <a asp-action="Book" asp-controller="Booking" asp-route-id="@car.Id" class="btn btn-primary">Book Now</a>
+                                    }
+                                    else
+                                    {
+                                        <a asp-action="Login" asp-controller="Account" class="btn btn-primary">Login to Book</a>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="text-center py-5">
+                <div class="card">
+                    <div class="card-body">
+                        <h3 class="text-muted">No cars available at the moment</h3>
+                        <p class="text-muted">Check back soon for our exclusive collection of luxury vehicles</p>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

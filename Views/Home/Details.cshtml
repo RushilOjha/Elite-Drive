@@ -1,0 +1,402 @@
+@model EliteDrive.Models.Car
+@{
+    ViewData["Title"] = @Model.Name + " - Elite Drive";
+}
+
+<!-- Breadcrumb -->
+<div class="container-fluid py-3" style="background-color: var(--bg-light);">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a asp-action="Index" class="text-decoration-none">Home</a></li>
+                <li class="breadcrumb-item"><a asp-action="Index" class="text-decoration-none">Cars</a></li>
+                <li class="breadcrumb-item active" aria-current="page">@Model.Name</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<!-- Car Detail Section -->
+<div class="container-fluid py-5">
+    <div class="container">
+        <div class="row">
+            <!-- Left Column - Images -->
+            <div class="col-lg-8 mb-4">
+                <!-- Main Image Carousel -->
+                <div class="card mb-3">
+                    <div class="position-relative" style="height: 500px; background-color: #000; overflow: hidden;">
+                        <img src="@Model.ImagePath" 
+                             class="card-img-top w-100 h-100" 
+                             alt="@Model.Name" 
+                             style="object-fit: cover;" 
+                             id="mainImage" />
+                        
+                        <!-- Navigation Arrows -->
+                        <button type="button" 
+                                class="btn btn-dark position-absolute top-50 start-0 translate-middle-y ms-3 rounded-circle" 
+                                onclick="prevImage()" 
+                                style="opacity: 0.8; z-index: 10; width: 50px; height: 50px; display: flex; align-items: center; justify-content-center; font-size: 1.5rem; cursor: pointer;">
+                            ❮
+                        </button>
+                        <button type="button" 
+                                class="btn btn-dark position-absolute top-50 end-0 translate-middle-y me-3 rounded-circle" 
+                                onclick="nextImage()" 
+                                style="opacity: 0.8; z-index: 10; width: 50px; height: 50px; display: flex; align-items: center; justify-content-center; font-size: 1.5rem; cursor: pointer;">
+                            ❯
+                        </button>
+                        
+                        <!-- Image Counter -->
+                        <div class="position-absolute bottom-0 end-0 m-3">
+                            <span class="badge bg-dark" style="font-size: 1rem; padding: 0.5rem 1rem;" id="imageCounter">1 / 1</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thumbnail Gallery -->
+                @if (Model.CarImages != null && Model.CarImages.Any())
+                {
+                    <div class="row g-2" id="thumbnailGallery">
+                        @foreach (var image in Model.CarImages.OrderBy(ci => ci.DisplayOrder))
+                        {
+                            <div class="col-3">
+                                <div class="card thumbnail-card" 
+                                     data-image-path="@image.ImagePath"
+                                     style="cursor: pointer; transition: transform 0.2s ease;">
+                                    <img src="@image.ImagePath" 
+                                         class="card-img-top" 
+                                         alt="@Model.Name" 
+                                         style="height: 100px; object-fit: cover; border: 3px solid transparent;" />
+                                </div>
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+
+            <!-- Right Column - Details -->
+            <div class="col-lg-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h1 class="fw-bold mb-2">@Model.Name</h1>
+                        <h2 class="fw-bold mb-3" style="color: var(--primary-black);">$@Model.Price.ToString("N0")</h2>
+
+                        <!-- Quick Specs -->
+                        <div class="row mb-4">
+                            @if (Model.RegYear.HasValue)
+                            {
+                                <div class="col-6 mb-2">
+                                    <div class="d-flex align-items-center">
+                                        <span class="me-2">📅</span>
+                                        <div>
+                                            <small class="text-muted d-block">Reg. Year</small>
+                                            <strong>@Model.RegYear</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.FuelType))
+                            {
+                                <div class="col-6 mb-2">
+                                    <div class="d-flex align-items-center">
+                                        <span class="me-2">⛽</span>
+                                        <div>
+                                            <small class="text-muted d-block">Fuel Type</small>
+                                            <strong>@Model.FuelType</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.Location))
+                            {
+                                <div class="col-6 mb-2">
+                                    <div class="d-flex align-items-center">
+                                        <span class="me-2">📍</span>
+                                        <div>
+                                            <small class="text-muted d-block">Location</small>
+                                            <strong>@Model.Location</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.Transmission))
+                            {
+                                <div class="col-6 mb-2">
+                                    <div class="d-flex align-items-center">
+                                        <span class="me-2">🔧</span>
+                                        <div>
+                                            <small class="text-muted d-block">Transmission</small>
+                                            <strong>@Model.Transmission</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+
+                        <hr class="my-4">
+
+                        <!-- Description -->
+                        <h5 class="fw-bold mb-3">Description</h5>
+                        <p class="text-muted mb-4">@Model.Description</p>
+
+                        <!-- Book Button -->
+                        @if (User.Identity?.IsAuthenticated == true)
+                        {
+                            <a asp-action="Book" asp-controller="Booking" asp-route-id="@Model.Id" class="btn btn-primary w-100 py-3">Book Now</a>
+                        }
+                        else
+                        {
+                            <a asp-action="Login" asp-controller="Account" class="btn btn-primary w-100 py-3">Login to Book</a>
+                        }
+
+                        <!-- Contact Info -->
+                        <div class="mt-4">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="fw-bold mb-3">Contact Us</h6>
+                                    <p class="mb-2 text-muted">
+                                        <i class="fas fa-phone me-2"></i>+91 98765 43210
+                                    </p>
+                                    <p class="mb-0 text-muted">
+                                        <i class="fas fa-envelope me-2"></i>sales@elitedrive.com
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Specifications -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title mb-0">Specifications</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            @if (!string.IsNullOrEmpty(Model.Engine))
+                            {
+                                <div class="col-md-4 mb-3">
+                                    <div class="d-flex justify-content-between border-bottom pb-2">
+                                        <span class="text-muted">Engine</span>
+                                        <strong>@Model.Engine</strong>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.Power))
+                            {
+                                <div class="col-md-4 mb-3">
+                                    <div class="d-flex justify-content-between border-bottom pb-2">
+                                        <span class="text-muted">Power</span>
+                                        <strong>@Model.Power</strong>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.Torque))
+                            {
+                                <div class="col-md-4 mb-3">
+                                    <div class="d-flex justify-content-between border-bottom pb-2">
+                                        <span class="text-muted">Torque</span>
+                                        <strong>@Model.Torque</strong>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.Acceleration))
+                            {
+                                <div class="col-md-4 mb-3">
+                                    <div class="d-flex justify-content-between border-bottom pb-2">
+                                        <span class="text-muted">0-100 km/h</span>
+                                        <strong>@Model.Acceleration</strong>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.TopSpeed))
+                            {
+                                <div class="col-md-4 mb-3">
+                                    <div class="d-flex justify-content-between border-bottom pb-2">
+                                        <span class="text-muted">Top Speed</span>
+                                        <strong>@Model.TopSpeed</strong>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.DriveType))
+                            {
+                                <div class="col-md-4 mb-3">
+                                    <div class="d-flex justify-content-between border-bottom pb-2">
+                                        <span class="text-muted">Drive Type</span>
+                                        <strong>@Model.DriveType</strong>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.Seats))
+                            {
+                                <div class="col-md-4 mb-3">
+                                    <div class="d-flex justify-content-between border-bottom pb-2">
+                                        <span class="text-muted">Seats</span>
+                                        <strong>@Model.Seats</strong>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.Doors))
+                            {
+                                <div class="col-md-4 mb-3">
+                                    <div class="d-flex justify-content-between border-bottom pb-2">
+                                        <span class="text-muted">Doors</span>
+                                        <strong>@Model.Doors</strong>
+                                    </div>
+                                </div>
+                            }
+                            @if (!string.IsNullOrEmpty(Model.Color))
+                            {
+                                <div class="col-md-4 mb-3">
+                                    <div class="d-flex justify-content-between pb-2">
+                                        <span class="text-muted">Color</span>
+                                        <strong>@Model.Color</strong>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title mb-0">Key Features</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-3 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <span class="me-2">✓</span>
+                                    <span>Premium Leather Interior</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <span class="me-2">✓</span>
+                                    <span>Panoramic Sunroof</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <span class="me-2">✓</span>
+                                    <span>Bang & Olufsen Audio</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <span class="me-2">✓</span>
+                                    <span>Adaptive Suspension</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <span class="me-2">✓</span>
+                                    <span>Carbon Fiber Trim</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <span class="me-2">✓</span>
+                                    <span>Navigation System</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <span class="me-2">✓</span>
+                                    <span>Heated Seats</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="d-flex align-items-center">
+                                    <span class="me-2">✓</span>
+                                    <span>Climate Control</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Store images in a simple array
+    const images = [
+        '@Model.ImagePath'
+        @if (Model.CarImages != null && Model.CarImages.Any())
+        {
+            foreach (var image in Model.CarImages.OrderBy(ci => ci.DisplayOrder))
+            {
+                <text>,'@image.ImagePath'</text>
+            }
+        }
+    ];
+
+    let currentIndex = 0;
+
+    function showImage(index) {
+        const mainImage = document.getElementById('mainImage');
+        mainImage.src = images[index];
+        currentIndex = index;
+        updateCounter();
+        updateThumbnails();
+    }
+
+    function nextImage() {
+        currentIndex = (currentIndex + 1) % images.length;
+        showImage(currentIndex);
+    }
+
+    function prevImage() {
+        currentIndex = (currentIndex - 1 + images.length) % images.length;
+        showImage(currentIndex);
+    }
+
+    function updateCounter() {
+        const counter = document.getElementById('imageCounter');
+        if (counter) {
+            counter.textContent = (currentIndex + 1) + ' / ' + images.length;
+        }
+    }
+
+    function updateThumbnails() {
+        const thumbnails = document.querySelectorAll('.thumbnail-card img');
+        thumbnails.forEach((thumb, index) => {
+            thumb.style.border = index === currentIndex ? '3px solid var(--primary-black)' : '3px solid transparent';
+        });
+    }
+
+    // Add click handlers to thumbnails
+    document.addEventListener('DOMContentLoaded', function() {
+        const thumbnailCards = document.querySelectorAll('.thumbnail-card');
+        thumbnailCards.forEach((card, index) => {
+            const imagePath = card.getAttribute('data-image-path');
+            card.addEventListener('click', function() {
+                const idx = images.indexOf(imagePath);
+                if (idx !== -1) {
+                    showImage(idx);
+                }
+            });
+        });
+    });
+
+    // Keyboard navigation
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            prevImage();
+        } else if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            nextImage();
+        }
+    });
+</script>

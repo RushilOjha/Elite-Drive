@@ -1,0 +1,106 @@
+@model AdminDashboardViewModel
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container-fluid py-5">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-12">
+                <h1 class="fw-bold">Admin Dashboard</h1>
+                <p class="text-muted">Manage your luxury car dealership</p>
+            </div>
+        </div>
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                @TempData["Success"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+
+        <!-- Stats Cards -->
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="stats-card">
+                    <h5>Total Cars</h5>
+                    <p class="display-4">@Model.TotalCars</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="stats-card">
+                    <h5>Total Bookings</h5>
+                    <p class="display-4">@Model.TotalBookings</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="stats-card">
+                    <h5>Pending Bookings</h5>
+                    <p class="display-4">@Model.PendingBookings</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">Quick Actions</h5>
+                        <a asp-action="CreateCar" class="btn btn-primary me-2">Add New Car</a>
+                        <a asp-action="Cars" class="btn btn-secondary me-2">Manage Cars</a>
+                        <a asp-action="Bookings" class="btn btn-success">View Bookings</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Bookings -->
+        <div class="row">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title mb-0">Recent Bookings</h5>
+                    </div>
+                    <div class="card-body">
+                        @if (Model.RecentBookings.Any())
+                        {
+                            <div class="table-responsive">
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th>Car</th>
+                                            <th>User</th>
+                                            <th>Date</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var booking in Model.RecentBookings)
+                                        {
+                                            <tr>
+                                                <td>@booking.Car.Name</td>
+                                                <td>@booking.User.Email</td>
+                                                <td>@booking.BookingDate.ToString("MM/dd/yyyy")</td>
+                                                <td>
+                                                    <span class="badge bg-@(booking.Status == "Pending" ? "warning" : booking.Status == "Approved" ? "success" : "danger")">
+                                                        @booking.Status
+                                                    </span>
+                                                </td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                        else
+                        {
+                            <p class="text-muted">No recent bookings.</p>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

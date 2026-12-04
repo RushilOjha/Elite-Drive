@@ -1,0 +1,365 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/rushilojha/EliteDrive/obj/Debug/net7.0/scopedcss/projectbundle/EliteDrive.bundle.scp.css",
+      "PackagePath": "staticwebassets/EliteDrive.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/.DS_Store",
+      "PackagePath": "staticwebassets/.DS_Store"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/css/site.css",
+      "PackagePath": "staticwebassets/css/site.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/14ccf980-c561-46b3-bbc5-0c7298c2d868.jpg",
+      "PackagePath": "staticwebassets/img/14ccf980-c561-46b3-bbc5-0c7298c2d868.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/16c315f9-64dc-4df4-b0a8-e3a6d8fd0206.jpg",
+      "PackagePath": "staticwebassets/img/16c315f9-64dc-4df4-b0a8-e3a6d8fd0206.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/20ba7766-9019-47cb-b940-c8e4024d0158.jpg",
+      "PackagePath": "staticwebassets/img/20ba7766-9019-47cb-b940-c8e4024d0158.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/239a3929-2837-4a11-a338-f3fb1e8531c6.jpg",
+      "PackagePath": "staticwebassets/img/239a3929-2837-4a11-a338-f3fb1e8531c6.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/25dd82ab-7e59-4487-b384-0eb22fd86ee0.jpg",
+      "PackagePath": "staticwebassets/img/25dd82ab-7e59-4487-b384-0eb22fd86ee0.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/2eede7f9-3b6f-4f8d-9803-a578c29016be.jpg",
+      "PackagePath": "staticwebassets/img/2eede7f9-3b6f-4f8d-9803-a578c29016be.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/2faefe99-298e-442f-99e2-4efb578c8a61.jpg",
+      "PackagePath": "staticwebassets/img/2faefe99-298e-442f-99e2-4efb578c8a61.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/364c9463-1b28-488f-b65b-5549fa4c1128.jpg",
+      "PackagePath": "staticwebassets/img/364c9463-1b28-488f-b65b-5549fa4c1128.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/58574526-9f07-4e70-9fb6-f97cd521c346.jpg",
+      "PackagePath": "staticwebassets/img/58574526-9f07-4e70-9fb6-f97cd521c346.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/672c2be7-c85d-4958-b510-057dec36805e.jpg",
+      "PackagePath": "staticwebassets/img/672c2be7-c85d-4958-b510-057dec36805e.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/819e87d3-91c9-4449-b24d-2e3dd5df6bbe.jpg",
+      "PackagePath": "staticwebassets/img/819e87d3-91c9-4449-b24d-2e3dd5df6bbe.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/a08462d9-c3b8-4f1f-9450-f223b95d3a88.jpg",
+      "PackagePath": "staticwebassets/img/a08462d9-c3b8-4f1f-9450-f223b95d3a88.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/b1ace386-e41c-48dd-ac3a-7410271bb656.jpg",
+      "PackagePath": "staticwebassets/img/b1ace386-e41c-48dd-ac3a-7410271bb656.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/b6c1689a-f978-40ee-8255-a241effed4e7.jpg",
+      "PackagePath": "staticwebassets/img/b6c1689a-f978-40ee-8255-a241effed4e7.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/bc835d56-a724-4fa0-8399-71257bca50ab.jpg",
+      "PackagePath": "staticwebassets/img/bc835d56-a724-4fa0-8399-71257bca50ab.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/cb53b76e-2dfb-4f5d-aa7d-33b405cd3023.jpg",
+      "PackagePath": "staticwebassets/img/cb53b76e-2dfb-4f5d-aa7d-33b405cd3023.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/cc3f0cbc-13b8-4c59-a0ad-00407288fbb5.jpg",
+      "PackagePath": "staticwebassets/img/cc3f0cbc-13b8-4c59-a0ad-00407288fbb5.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/d0d98aad-e1b8-43ba-bcac-ffc4f7bd99f2.jpg",
+      "PackagePath": "staticwebassets/img/d0d98aad-e1b8-43ba-bcac-ffc4f7bd99f2.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/default-car.jpg",
+      "PackagePath": "staticwebassets/img/default-car.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/f23fdab4-1aaf-4926-8e74-610cdd72c934.jpg",
+      "PackagePath": "staticwebassets/img/f23fdab4-1aaf-4926-8e74-610cdd72c934.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/img/ferrari-sf90.jpg",
+      "PackagePath": "staticwebassets/img/ferrari-sf90.jpg"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/js/site.js",
+      "PackagePath": "staticwebassets/js/site.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/.DS_Store",
+      "PackagePath": "staticwebassets/lib/.DS_Store"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/.DS_Store",
+      "PackagePath": "staticwebassets/lib/bootstrap/.DS_Store"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/LICENSE",
+      "PackagePath": "staticwebassets/lib/bootstrap"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/.DS_Store",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/.DS_Store"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js.map"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery-validation/LICENSE.md",
+      "PackagePath": "staticwebassets/lib/jquery-validation/LICENSE.md"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery-validation/dist/additional-methods.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.min.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.min.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery/dist/jquery.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery/dist/jquery.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.js"
+    },
+    {
+      "Id": "/Users/rushilojha/EliteDrive/wwwroot/lib/jquery/dist/jquery.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.map"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.EliteDrive.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.build.EliteDrive.props",
+      "PackagePath": "build\\EliteDrive.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.EliteDrive.props",
+      "PackagePath": "buildMultiTargeting\\EliteDrive.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.EliteDrive.props",
+      "PackagePath": "buildTransitive\\EliteDrive.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

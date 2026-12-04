@@ -1,0 +1,147 @@
+@model EliteDrive.Models.Car
+@{
+    ViewData["Title"] = "Add New Car";
+}
+
+<div class="container-fluid py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-10">
+                <div class="card">
+                    <div class="card-header">
+                        <h4 class="mb-0">Add New Car</h4>
+                    </div>
+                    <div class="card-body">
+                        @if (TempData["Error"] != null)
+                        {
+                            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                                @TempData["Error"]
+                                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                            </div>
+                        }
+
+                        <form asp-action="CreateCar" enctype="multipart/form-data">
+                            <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+                            <!-- Basic Information -->
+                            <h5 class="fw-bold mb-3">Basic Information</h5>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label asp-for="Name" class="form-label">Car Name *</label>
+                                    <input asp-for="Name" class="form-control" placeholder="e.g., Ferrari SF90 Stradale" required />
+                                    <span asp-validation-for="Name" class="text-danger"></span>
+                                </div>
+
+                                <div class="col-md-6 mb-3">
+                                    <label asp-for="Price" class="form-label">Price ($) *</label>
+                                    <input asp-for="Price" class="form-control" type="number" step="0.01" placeholder="e.g., 500000" required />
+                                    <span asp-validation-for="Price" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="Description" class="form-label">Description *</label>
+                                <textarea asp-for="Description" class="form-control" rows="3" placeholder="e.g., Hybrid Supercar · 950 HP" required></textarea>
+                                <span asp-validation-for="Description" class="text-danger"></span>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label asp-for="RegYear" class="form-label">Registration Year</label>
+                                    <input asp-for="RegYear" class="form-control" type="number" placeholder="e.g., 2024" />
+                                </div>
+
+                                <div class="col-md-6 mb-3">
+                                    <label asp-for="Location" class="form-label">Location</label>
+                                    <input asp-for="Location" class="form-control" placeholder="e.g., Mumbai" />
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Car Images (Optional)</label>
+                                <input type="file" name="imageFiles" class="form-control" accept="image/*" multiple />
+                                <small class="text-muted">Upload multiple images of the car (JPG, PNG, etc.). First image will be the main image. Leave blank to use default image.</small>
+                            </div>
+
+                            <hr class="my-4">
+
+                            <!-- Specifications -->
+                            <h5 class="fw-bold mb-3">Specifications</h5>
+                            <div class="row">
+                                <div class="col-md-4 mb-3">
+                                    <label asp-for="Engine" class="form-label">Engine</label>
+                                    <input asp-for="Engine" class="form-control" placeholder="e.g., V8 Twin-Turbo" />
+                                </div>
+
+                                <div class="col-md-4 mb-3">
+                                    <label asp-for="Power" class="form-label">Power</label>
+                                    <input asp-for="Power" class="form-control" placeholder="e.g., 503 HP" />
+                                </div>
+
+                                <div class="col-md-4 mb-3">
+                                    <label asp-for="Torque" class="form-label">Torque</label>
+                                    <input asp-for="Torque" class="form-control" placeholder="e.g., 680 Nm" />
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-4 mb-3">
+                                    <label asp-for="Acceleration" class="form-label">0-100 km/h</label>
+                                    <input asp-for="Acceleration" class="form-control" placeholder="e.g., 3.6 seconds" />
+                                </div>
+
+                                <div class="col-md-4 mb-3">
+                                    <label asp-for="TopSpeed" class="form-label">Top Speed</label>
+                                    <input asp-for="TopSpeed" class="form-control" placeholder="e.g., 314 km/h" />
+                                </div>
+
+                                <div class="col-md-4 mb-3">
+                                    <label asp-for="FuelType" class="form-label">Fuel Type</label>
+                                    <input asp-for="FuelType" class="form-control" placeholder="e.g., Petrol" />
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-4 mb-3">
+                                    <label asp-for="Transmission" class="form-label">Transmission</label>
+                                    <input asp-for="Transmission" class="form-control" placeholder="e.g., Automatic" />
+                                </div>
+
+                                <div class="col-md-4 mb-3">
+                                    <label asp-for="DriveType" class="form-label">Drive Type</label>
+                                    <input asp-for="DriveType" class="form-control" placeholder="e.g., RWD" />
+                                </div>
+
+                                <div class="col-md-4 mb-3">
+                                    <label asp-for="Color" class="form-label">Color</label>
+                                    <input asp-for="Color" class="form-control" placeholder="e.g., Red" />
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label asp-for="Seats" class="form-label">Seats</label>
+                                    <input asp-for="Seats" class="form-control" type="number" placeholder="e.g., 2" />
+                                </div>
+
+                                <div class="col-md-6 mb-3">
+                                    <label asp-for="Doors" class="form-label">Doors</label>
+                                    <input asp-for="Doors" class="form-control" type="number" placeholder="e.g., 2" />
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-between mt-4">
+                                <a asp-action="Cars" class="btn btn-secondary">Cancel</a>
+                                <button type="submit" class="btn btn-primary">Add Car</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

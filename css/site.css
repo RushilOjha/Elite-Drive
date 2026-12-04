@@ -1,0 +1,550 @@
+/* ============================================
+   ELITE DRIVE - Big Boy Toyz Inspired Theme
+   ============================================ */
+
+/* ===== CSS Variables for Easy Customization ===== */
+:root {
+    /* Primary Colors */
+    --primary-black: #1a1a1a;
+    --primary-dark: #2d2d2d;
+    --accent-green: #25d366;
+    --accent-red: #e74c3c;
+    --accent-orange: #f39c12;
+
+    /* Background Colors */
+    --bg-light: #f5f5f5;
+    --bg-white: #ffffff;
+    --bg-card: #ffffff;
+
+    /* Text Colors */
+    --text-primary: #1a1a1a;
+    --text-secondary: #666666;
+    --text-light: #999999;
+    --text-white: #ffffff;
+
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 3rem;
+
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Google Fonts ===== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+/* ===== Base Styles ===== */
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* ===== Header/Navigation ===== */
+.navbar {
+    background-color: var(--primary-black) !important;
+    border-bottom: 2px solid var(--primary-dark);
+    padding: 1rem 0;
+    box-shadow: var(--shadow-md);
+}
+
+.navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.8rem;
+    color: var(--text-white) !important;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.navbar-brand:hover {
+    color: var(--accent-green) !important;
+}
+
+.nav-link {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--text-white) !important;
+    padding: 0.75rem 1.25rem !important;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.nav-link:hover {
+    color: var(--accent-green) !important;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-sm);
+}
+
+.navbar-toggler {
+    border-color: var(--text-white);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+    background-color: var(--primary-black) !important;
+    border-color: var(--primary-black) !important;
+    color: var(--text-white) !important;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border-radius: var(--radius-sm);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark) !important;
+    border-color: var(--primary-dark) !important;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+    background-color: var(--bg-white) !important;
+    border-color: var(--text-light) !important;
+    color: var(--text-primary) !important;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    padding: 0.75rem 2rem;
+    border-radius: var(--radius-sm);
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: var(--bg-light) !important;
+    border-color: var(--text-secondary) !important;
+}
+
+.btn-outline-primary {
+    color: var(--primary-black) !important;
+    border-color: var(--primary-black) !important;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    padding: 0.5rem 1.5rem;
+    border-radius: var(--radius-sm);
+    transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-black) !important;
+    color: var(--text-white) !important;
+}
+
+.btn-outline-danger {
+    color: var(--accent-red) !important;
+    border-color: var(--accent-red) !important;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    padding: 0.5rem 1.5rem;
+    border-radius: var(--radius-sm);
+    transition: all 0.3s ease;
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--accent-red) !important;
+    color: var(--text-white) !important;
+}
+
+.btn-success {
+    background-color: var(--accent-green) !important;
+    border-color: var(--accent-green) !important;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    border-radius: var(--radius-sm);
+}
+
+.btn-success:hover {
+    background-color: #1ebc57 !important;
+    border-color: #1ebc57 !important;
+}
+
+/* ===== Cards ===== */
+.card {
+    background-color: var(--bg-card);
+    border: none;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background-color: var(--primary-black);
+    color: var(--text-white);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    padding: 1.25rem;
+    border: none;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.card-text {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    color: var(--text-secondary);
+    margin-bottom: 0.75rem;
+}
+
+.card-img-top {
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    object-fit: cover;
+    height: 250px;
+}
+
+/* ===== Form Elements ===== */
+.form-control {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    border: 1px solid var(--text-light);
+    border-radius: var(--radius-sm);
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--primary-black);
+    box-shadow: 0 0 0 0.2rem rgba(26, 26, 26, 0.1);
+}
+
+.form-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.form-select {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    border: 1px solid var(--text-light);
+    border-radius: var(--radius-sm);
+    padding: 0.75rem 1rem;
+}
+
+/* ===== Alerts ===== */
+.alert {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    border: none;
+    border-radius: var(--radius-md);
+    padding: 1rem 1.5rem;
+}
+
+.alert-success {
+    background-color: var(--accent-green);
+    color: var(--text-white);
+}
+
+.alert-danger {
+    background-color: var(--accent-red);
+    color: var(--text-white);
+}
+
+.alert-info {
+    background-color: var(--primary-black);
+    color: var(--text-white);
+}
+
+.alert-warning {
+    background-color: var(--accent-orange);
+    color: var(--text-white);
+}
+
+/* ===== Tables ===== */
+.table {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.table thead th {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: var(--text-primary);
+    background-color: var(--bg-light);
+    border-bottom: 2px solid var(--primary-black);
+}
+
+.table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.table tbody tr:hover {
+    background-color: var(--bg-light);
+}
+
+/* ===== Badges ===== */
+.badge {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-sm);
+}
+
+.badge.bg-success {
+    background-color: var(--accent-green) !important;
+}
+
+.badge.bg-warning {
+    background-color: var(--accent-orange) !important;
+}
+
+.badge.bg-danger {
+    background-color: var(--accent-red) !important;
+}
+
+.badge.bg-primary {
+    background-color: var(--primary-black) !important;
+}
+
+/* ===== Container ===== */
+.container-fluid {
+    padding: 0;
+}
+
+.container {
+    padding: 0 1rem;
+}
+
+/* ===== Main Content ===== */
+main {
+    padding: var(--spacing-lg) 0;
+    min-height: calc(100vh - 200px);
+}
+
+/* ===== Hero Section ===== */
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-black) 0%, var(--primary-dark) 100%);
+    color: var(--text-white);
+    padding: var(--spacing-xl) 0;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-section p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 1.25rem;
+    color: var(--text-light);
+    margin-bottom: var(--spacing-lg);
+}
+
+/* ===== Car Cards Specific ===== */
+.car-card {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--bg-white);
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.car-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-8px);
+}
+
+.car-card-image {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.car-card-body {
+    padding: 1.25rem;
+}
+
+.car-card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.car-card-price {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--primary-black);
+    margin-bottom: 0.75rem;
+}
+
+.car-card-description {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.car-card-specs {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.car-card-spec {
+    background-color: var(--bg-light);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: var(--primary-black);
+    color: var(--text-white);
+    padding: var(--spacing-xl) 0 var(--spacing-md);
+    margin-top: auto;
+}
+
+footer a {
+    color: var(--text-white);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--accent-green);
+}
+
+/* ===== Filter Bar ===== */
+.filter-bar {
+    background-color: var(--bg-white);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.filter-bar h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+/* ===== Stats Cards ===== */
+.stats-card {
+    background: linear-gradient(135deg, var(--primary-black) 0%, var(--primary-dark) 100%);
+    color: var(--text-white);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    box-shadow: var(--shadow-md);
+    transition: all 0.3s ease;
+}
+
+.stats-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.stats-card h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    opacity: 0.9;
+    margin-bottom: var(--spacing-sm);
+}
+
+.stats-card .display-4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 3rem;
+    margin: 0;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.4rem;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+
+    .car-card-image {
+        height: 180px;
+    }
+}
+
+/* ===== Utility Classes ===== */
+.text-elite-black {
+    color: var(--primary-black) !important;
+}
+
+.bg-elite-black {
+    background-color: var(--primary-black) !important;
+}
+
+.border-elite-black {
+    border-color: var(--primary-black) !important;
+}
+
+/* ===== Focus States ===== */
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.2rem rgba(26, 26, 26, 0.1);
+}
